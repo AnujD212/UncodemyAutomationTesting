@@ -1,0 +1,26 @@
+2025-09-14 12:12:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\anujd\eclipse-workspace2\BankProject\testngNew.xml
+
+2025-09-14 12:12:28 INFO  TC_01Register:15 - starting of home Page
+2025-09-14 12:12:31 INFO  TC_01Register:23 - starting of RegisterPage
+2025-09-14 12:12:33 INFO  TC_01Register:40 - end of register
+2025-09-14 15:59:45 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\anujd\eclipse-workspace2\BankProject\testngFINAL.xml
+
+2025-09-14 15:59:58 INFO  TC_01Register:15 - starting of home Page
+2025-09-14 15:59:59 INFO  TC_01Register:23 - starting of RegisterPage
+2025-09-14 16:00:03 INFO  TC_01Register:40 - end of register
+2025-09-14 16:02:36 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\anujd\eclipse-workspace2\BankProject\testngFINAL.xml
+
+2025-09-14 16:02:46 INFO  TC_01Register:15 - starting of home Page
+2025-09-14 16:02:48 INFO  TC_01Register:23 - starting of RegisterPage
+2025-09-14 16:02:52 INFO  TC_01Register:40 - end of register
+2025-09-14 16:03:11 INFO  TC_003LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:13 INFO  TC_003LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:14 INFO  TC_003LoginDDT:70 - **** Finished TC_003_LoginDDT *****
+2025-09-14 16:03:14 INFO  TC_003LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:16 INFO  TC_003LoginDDT:70 - **** Finished TC_003_LoginDDT *****
+2025-09-14 16:03:16 INFO  TC_003LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:18 INFO  TC_003LoginDDT:70 - **** Finished TC_003_LoginDDT *****
+2025-09-14 16:03:18 INFO  TC_003LoginDDT:24 - **** Starting TC_003_LoginDDT *****
